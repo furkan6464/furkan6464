@@ -35,6 +35,8 @@ furkan = {
   <img src="assets/card-mediqueue.svg" width="100%" alt="MEDIQUEUE: health tourism startup connecting patients, clinics and doctors" />
 </a>
 
+<img src="assets/card-fineria.svg" width="100%" alt="Fineria: BIST, US markets and crypto on one screen, with Attention-LSTM predictions" />
+
 <p align="center">
   <img src="assets/card-ekomai.svg" width="49%" alt="EkomAI: TEKNOFEST 2025 FinTech finalist, 7th of 428" />
   <a href="https://github.com/furkan6464/fineria-ecotrade"><img src="assets/card-ecotrade.svg" width="49%" alt="EcoTrade: AI energy trading platform" /></a>
