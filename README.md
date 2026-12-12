@@ -1,22 +1,16 @@
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Furkan Közkaya: AI, machine learning and data science. Co-founder of MEDIQUEUE." />
+  <picture><source media="(max-width: 600px)" srcset="assets/m/header.svg" /><img src="assets/header.svg" width="100%" alt="Furkan Közkaya: AI, machine learning and data science. Co-founder of MEDIQUEUE." /></picture>
 </div>
 
 ### 👋 Hi, I'm Furkan
 
 I'm a **Management Information Systems** student at **Düzce University** and co-founder of **MEDIQUEUE**. I work where **data science, machine learning and AI** meet real products, across health tech, fintech, energy and agriculture.
 
-```python
-furkan = {
-    "role":      "Co-Founder @ MEDIQUEUE",
-    "school":    "Düzce University, Management Information Systems",
-    "community": "DU KALİTET: Head of Project & R&D, FinTech Team Captain",
-    "focus":     ["Data Science", "Machine Learning", "AI Products"],
-    "domains":   ["HealthTech", "FinTech", "Energy", "AgriTech"],
-}
-```
+<picture><source media="(max-width: 600px)" srcset="assets/m/whoami.svg" /><img src="assets/whoami.svg" width="100%" alt="Co-Founder at MEDIQUEUE, Management Information Systems at Düzce University, Head of Project and R&amp;D at DU KALİTET, FinTech Team Captain. Focus: data science, machine learning, AI products." /></picture>
 
-## 🐍 My contributions
+<br />
+
+<picture><source media="(max-width: 600px)" srcset="assets/m/sec-snake.svg" /><img src="assets/sec-snake.svg" width="100%" alt="My contributions" /></picture>
 
 <div align="center">
   <picture>
@@ -25,36 +19,44 @@ furkan = {
   </picture>
 </div>
 
-## 🏆 Achievements
+<br />
 
-<img src="assets/journey.svg" width="100%" alt="TEKNOFEST FinTech 7th of 428 (EkomAI), Energy Hackathon 5th of 27 and Best Technical Depth (EcoTrade), TEKNOFEST 2026 team captain, MEDIQUEUE 1st of 301 and Patent Award, TÜBİTAK 2209-A (GROW), ICEBERG Demo Day 2026 Top 20" />
+<picture><source media="(max-width: 600px)" srcset="assets/m/sec-wins.svg" /><img src="assets/sec-wins.svg" width="100%" alt="Achievements" /></picture>
 
-## 🚀 Projects
+<picture><source media="(max-width: 600px)" srcset="assets/m/journey.svg" /><img src="assets/journey.svg" width="100%" alt="TEKNOFEST FinTech 7th of 428 (EkomAI), Energy Hackathon 5th of 27 and Best Technical Depth (EcoTrade), TEKNOFEST 2026 team captain, MEDIQUEUE 1st of 301 and Patent Award, TÜBİTAK 2209-A (GROW), ICEBERG Demo Day 2026 Top 20" /></picture>
+
+<br />
+
+<picture><source media="(max-width: 600px)" srcset="assets/m/sec-projects.svg" /><img src="assets/sec-projects.svg" width="100%" alt="Projects" /></picture>
 
 <a href="https://www.linkedin.com/company/medyqueue/">
-  <img src="assets/card-mediqueue.svg" width="100%" alt="MEDIQUEUE: health tourism startup connecting patients, clinics and doctors" />
+  <picture><source media="(max-width: 600px)" srcset="assets/m/card-mediqueue.svg" /><img src="assets/card-mediqueue.svg" width="100%" alt="MEDIQUEUE: health tourism startup connecting patients, clinics and doctors" /></picture>
 </a>
 
-<img src="assets/card-fineria.svg" width="100%" alt="Fineria: BIST, US markets and crypto on one screen, with Attention-LSTM predictions" />
+<picture><source media="(max-width: 600px)" srcset="assets/m/card-fineria.svg" /><img src="assets/card-fineria.svg" width="100%" alt="Fineria: BIST, US markets and crypto on one screen, with Attention-LSTM predictions" /></picture>
 
 <p align="center">
-  <img src="assets/card-ekomai.svg" width="49%" alt="EkomAI: TEKNOFEST 2025 FinTech finalist, 7th of 428" />
-  <a href="https://github.com/furkan6464/fineria-ecotrade"><img src="assets/card-ecotrade.svg" width="49%" alt="EcoTrade: AI energy trading platform" /></a>
+  <picture><source media="(max-width: 600px)" srcset="assets/m/card-ekomai.svg" width="100%" /><img src="assets/card-ekomai.svg" width="49%" alt="EkomAI: TEKNOFEST 2025 FinTech finalist, 7th of 428" /></picture>
+  <a href="https://github.com/furkan6464/fineria-ecotrade"><picture><source media="(max-width: 600px)" srcset="assets/m/card-ecotrade.svg" width="100%" /><img src="assets/card-ecotrade.svg" width="49%" alt="EcoTrade: AI energy trading platform" /></picture></a>
 </p>
 <p align="center">
-  <img src="assets/card-grow.svg" width="49%" alt="GROW: TÜBİTAK 2209-A smart agriculture research project" />
-  <img src="assets/card-reviews.svg" width="49%" alt="App Review Analyzer: sentiment analysis of app store reviews" />
+  <picture><source media="(max-width: 600px)" srcset="assets/m/card-grow.svg" width="100%" /><img src="assets/card-grow.svg" width="49%" alt="GROW: TÜBİTAK 2209-A smart agriculture research project" /></picture>
+  <picture><source media="(max-width: 600px)" srcset="assets/m/card-reviews.svg" width="100%" /><img src="assets/card-reviews.svg" width="49%" alt="App Review Analyzer: sentiment analysis of app store reviews" /></picture>
 </p>
 
 <a href="https://github.com/furkan6464/tofiby">
-  <img src="assets/card-tofiby.svg" width="100%" alt="Tofiby: a habit app where daily goals grow a pixel pet" />
+  <picture><source media="(max-width: 600px)" srcset="assets/m/card-tofiby.svg" /><img src="assets/card-tofiby.svg" width="100%" alt="Tofiby: a habit app where daily goals grow a pixel pet" /></picture>
 </a>
 
-## 🧠 Tech Stack
+<br />
 
-<img src="assets/stack.svg" width="100%" alt="Machine learning, forecasting, NLP, OCR, LLM APIs, Python, TypeScript, JavaScript, C#, Dart, Next.js, React, Tailwind CSS, Flutter, FastAPI, .NET, Supabase, PostgreSQL, Git" />
+<picture><source media="(max-width: 600px)" srcset="assets/m/sec-stack.svg" /><img src="assets/sec-stack.svg" width="100%" alt="Tech Stack" /></picture>
 
-## 📈 Contributions in 3D
+<picture><source media="(max-width: 600px)" srcset="assets/m/stack.svg" /><img src="assets/stack.svg" width="100%" alt="Machine learning, forecasting, NLP, OCR, LLM APIs, Python, TypeScript, JavaScript, C#, Dart, Next.js, React, Tailwind CSS, Flutter, FastAPI, .NET, Supabase, PostgreSQL, Git" /></picture>
+
+<br />
+
+<picture><source media="(max-width: 600px)" srcset="assets/m/sec-3d.svg" /><img src="assets/sec-3d.svg" width="100%" alt="Contributions in 3D" /></picture>
 
 <img src="profile-3d-contrib/profile-customize.svg" width="100%" alt="3D contribution calendar" />
 
@@ -67,4 +69,4 @@ furkan = {
 
 <br />
 
-<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+<picture><source media="(max-width: 600px)" srcset="assets/m/footer.svg" /><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by" /></picture>
